@@ -36,6 +36,15 @@ spec:
       description: Blueprint cost details
       url: https://cloud.google.com/products/calculator?id=02fb0c45-cc29-4567-8cc6-f72ac9024add
   content:
+    architecture:
+      diagramUrl: https://www.link-to-architecture-diagram.com
+      description:
+        - 1. Architecture description step no. 1
+        - 2. Architecture description step no. 2
+        - 3. Architecture description step no. N
+    documentation:
+      - title: Hosting a Static Website
+        url: https://cloud.google.com/storage/docs/hosting-static-website
     examples:
       - name: simple_example
         location: examples/simple_example
@@ -53,8 +62,8 @@ spec:
         description: "Document AI processor type, refer: https://cloud.google.com/document-ai/docs/reference/rest/v1/projects.locations.processorTypes#resource:-processortype"
         varType: string
         required: true
-      - name: location
-        description: Document AI location, see https://cloud.google.com/document-ai/docs/regions
+      - name: processor_location
+        description: Document AI location, see https://cloud.google.com/document-ai/docs/regions, possible values eu,us
         varType: string
         required: true
       - name: kms_key_name
