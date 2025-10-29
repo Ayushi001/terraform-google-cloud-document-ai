@@ -23,7 +23,7 @@ spec:
     title: terraform-google-document-ai
     source:
       repo: sso://ospo-internal/releasing/terraform-google-document-ai/terraform-google-document-ai
-    version: 0.0.1
+    version: 0.0.2
     actuationTool:
       flavor: Terraform
       version: ">= 1.3"
